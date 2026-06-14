@@ -1,0 +1,242 @@
+{
+  "baseUrl": "https://6a2d62bd2edd4cb330d119ab.mockapi.io/api/v1/",
+  "players": [
+    {
+      "createdAt": "2026-06-13T09:00:00.000Z",
+      "name": "Ryan Tan Wei Jie",
+      "avatarUrl": "https://ui-avatars.com/api/?name=Ryan+Tan+Wei+Jie&size=256&background=0B7A4B&color=FFFFFF&bold=true&format=png",
+      "club": "Driver",
+      "handicap": 4,
+      "country": "Singapore",
+      "homeCourse": "Marina Bay Golf Course",
+      "updatedAt": 1781352000000,
+      "id": "1"
+    },
+    {
+      "createdAt": "2026-06-13T09:05:00.000Z",
+      "name": "Nur Aisyah Rahman",
+      "avatarUrl": "https://ui-avatars.com/api/?name=Nur+Aisyah+Rahman&size=256&background=7A1B8F&color=FFFFFF&bold=true&format=png",
+      "club": "Iron 7",
+      "handicap": 8,
+      "country": "Singapore",
+      "homeCourse": "Laguna National Golf Resort Club",
+      "updatedAt": 1781352300000,
+      "id": "2"
+    },
+    {
+      "createdAt": "2026-06-13T09:10:00.000Z",
+      "name": "Daniel Lim Jun Hao",
+      "avatarUrl": "https://ui-avatars.com/api/?name=Daniel+Lim+Jun+Hao&size=256&background=1F4E79&color=FFFFFF&bold=true&format=png",
+      "club": "Hybrid",
+      "handicap": 6,
+      "country": "Singapore",
+      "homeCourse": "Sentosa Golf Club",
+      "updatedAt": 1781352600000,
+      "id": "3"
+    },
+    {
+      "createdAt": "2026-06-13T09:15:00.000Z",
+      "name": "Arjun Menon",
+      "avatarUrl": "https://ui-avatars.com/api/?name=Arjun+Menon&size=256&background=8A4B08&color=FFFFFF&bold=true&format=png",
+      "club": "Wedge",
+      "handicap": 11,
+      "country": "Singapore",
+      "homeCourse": "Keppel Club",
+      "updatedAt": 1781352900000,
+      "id": "4"
+    },
+    {
+      "createdAt": "2026-06-13T09:20:00.000Z",
+      "name": "Sophia Lee Jia Min",
+      "avatarUrl": "https://ui-avatars.com/api/?name=Sophia+Lee+Jia+Min&size=256&background=8F1D3A&color=FFFFFF&bold=true&format=png",
+      "club": "Wood 3",
+      "handicap": 5,
+      "country": "Singapore",
+      "homeCourse": "Singapore Island Country Club",
+      "updatedAt": 1781353200000,
+      "id": "5"
+    }
+  ],
+  "shots": [
+    {
+      "id": "1",
+      "createdAt": "2026-06-13T10:00:00.000Z",
+      "playerId": "1",
+      "club": "Driver",
+      "ballSpeed": 166.4,
+      "launchAngle": 12.8,
+      "carryDistance": 284.0,
+      "spinRate": 2450,
+      "smashFactor": 1.48,
+      "shotDate": "2026-06-01T09:30:00Z"
+    },
+    {
+      "id": "2",
+      "createdAt": "2026-06-13T10:02:00.000Z",
+      "playerId": "1",
+      "club": "Driver",
+      "ballSpeed": 162.1,
+      "launchAngle": 13.6,
+      "carryDistance": 276.5,
+      "spinRate": 2580,
+      "smashFactor": 1.45,
+      "shotDate": "2026-06-01T09:34:00Z"
+    },
+    {
+      "id": "3",
+      "createdAt": "2026-06-13T10:04:00.000Z",
+      "playerId": "1",
+      "club": "Iron 7",
+      "ballSpeed": 119.8,
+      "launchAngle": 18.9,
+      "carryDistance": 168.2,
+      "spinRate": 6210,
+      "smashFactor": 1.36,
+      "shotDate": "2026-06-01T09:40:00Z"
+    },
+    {
+      "id": "4",
+      "createdAt": "2026-06-13T10:06:00.000Z",
+      "playerId": "2",
+      "club": "Iron 7",
+      "ballSpeed": 112.5,
+      "launchAngle": 20.1,
+      "carryDistance": 154.8,
+      "spinRate": 6680,
+      "smashFactor": 1.33,
+      "shotDate": "2026-06-02T08:10:00Z"
+    },
+    {
+      "id": "5",
+      "createdAt": "2026-06-13T10:08:00.000Z",
+      "playerId": "2",
+      "club": "Wedge",
+      "ballSpeed": 82.4,
+      "launchAngle": 31.4,
+      "carryDistance": 92.6,
+      "spinRate": 9120,
+      "smashFactor": 1.19,
+      "shotDate": "2026-06-02T08:16:00Z"
+    },
+    {
+      "id": "6",
+      "createdAt": "2026-06-13T10:10:00.000Z",
+      "playerId": "2",
+      "club": "Iron 7",
+      "ballSpeed": 115.2,
+      "launchAngle": 19.6,
+      "carryDistance": 158.4,
+      "spinRate": 6410,
+      "smashFactor": 1.34,
+      "shotDate": "2026-06-02T08:21:00Z"
+    },
+    {
+      "id": "7",
+      "createdAt": "2026-06-13T10:12:00.000Z",
+      "playerId": "3",
+      "club": "Hybrid",
+      "ballSpeed": 139.7,
+      "launchAngle": 15.2,
+      "carryDistance": 216.9,
+      "spinRate": 3890,
+      "smashFactor": 1.42,
+      "shotDate": "2026-06-03T10:05:00Z"
+    },
+    {
+      "id": "8",
+      "createdAt": "2026-06-13T10:14:00.000Z",
+      "playerId": "3",
+      "club": "Wood 3",
+      "ballSpeed": 151.9,
+      "launchAngle": 13.9,
+      "carryDistance": 241.3,
+      "spinRate": 3220,
+      "smashFactor": 1.46,
+      "shotDate": "2026-06-03T10:11:00Z"
+    },
+    {
+      "id": "9",
+      "createdAt": "2026-06-13T10:16:00.000Z",
+      "playerId": "3",
+      "club": "Hybrid",
+      "ballSpeed": 142.6,
+      "launchAngle": 14.8,
+      "carryDistance": 221.7,
+      "spinRate": 3740,
+      "smashFactor": 1.43,
+      "shotDate": "2026-06-03T10:17:00Z"
+    },
+    {
+      "id": "10",
+      "createdAt": "2026-06-13T10:18:00.000Z",
+      "playerId": "4",
+      "club": "Wedge",
+      "ballSpeed": 78.6,
+      "launchAngle": 34.2,
+      "carryDistance": 86.4,
+      "spinRate": 9870,
+      "smashFactor": 1.16,
+      "shotDate": "2026-06-04T07:50:00Z"
+    },
+    {
+      "id": "11",
+      "createdAt": "2026-06-13T10:20:00.000Z",
+      "playerId": "4",
+      "club": "Iron 9",
+      "ballSpeed": 96.8,
+      "launchAngle": 26.5,
+      "carryDistance": 122.1,
+      "spinRate": 7820,
+      "smashFactor": 1.28,
+      "shotDate": "2026-06-04T07:55:00Z"
+    },
+    {
+      "id": "12",
+      "createdAt": "2026-06-13T10:22:00.000Z",
+      "playerId": "4",
+      "club": "Wedge",
+      "ballSpeed": 80.3,
+      "launchAngle": 33.6,
+      "carryDistance": 89.7,
+      "spinRate": 9630,
+      "smashFactor": 1.17,
+      "shotDate": "2026-06-04T08:01:00Z"
+    },
+    {
+      "id": "13",
+      "createdAt": "2026-06-13T10:24:00.000Z",
+      "playerId": "5",
+      "club": "Wood 3",
+      "ballSpeed": 154.2,
+      "launchAngle": 12.9,
+      "carryDistance": 247.8,
+      "spinRate": 3060,
+      "smashFactor": 1.47,
+      "shotDate": "2026-06-05T11:20:00Z"
+    },
+    {
+      "id": "14",
+      "createdAt": "2026-06-13T10:26:00.000Z",
+      "playerId": "5",
+      "club": "Driver",
+      "ballSpeed": 161.5,
+      "launchAngle": 11.8,
+      "carryDistance": 269.2,
+      "spinRate": 2710,
+      "smashFactor": 1.46,
+      "shotDate": "2026-06-05T11:25:00Z"
+    },
+    {
+      "id": "15",
+      "createdAt": "2026-06-13T10:28:00.000Z",
+      "playerId": "5",
+      "club": "Wood 3",
+      "ballSpeed": 152.7,
+      "launchAngle": 13.4,
+      "carryDistance": 244.6,
+      "spinRate": 3180,
+      "smashFactor": 1.45,
+      "shotDate": "2026-06-05T11:31:00Z"
+    }
+  ]
+}

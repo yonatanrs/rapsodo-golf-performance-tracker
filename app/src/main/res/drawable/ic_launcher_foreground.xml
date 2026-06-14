@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:left="26dp"
+        android:right="26dp"
+        android:top="42dp"
+        android:bottom="42dp">
+        <bitmap
+            android:src="@drawable/rapsodo_logo"
+            android:gravity="center" />
+    </item>
+
+</layer-list>
